@@ -1,0 +1,34 @@
+@function fluid($n, $f) {
+  @return clamp(#{$n}px, calc(#{$n}px + (#{$f} - #{$n}) * ((100vw - 375px) / (834 - 375))), #{$f}px);
+}
+
+.hero {
+    background: url(./images/background.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-top: -79px;
+    height: 400px;
+
+    &__content {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding-top: 204px;
+    }
+
+    &__title {
+        font-weight: 600;
+        font-size: fluid(48, 64);
+    }
+}
+
+@media screen and (max-width:626px) {
+    .hero {
+        margin-top: -100px;
+
+        &__title {
+            text-align: center;
+        }
+    }
+}

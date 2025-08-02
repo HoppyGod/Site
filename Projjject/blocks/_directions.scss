@@ -1,0 +1,114 @@
+@function fluid($n, $f) {
+  @return clamp(#{$n}px, calc(#{$n}px + (#{$f} - #{$n}) * ((100vw - 375px) / (834 - 375))), #{$f}px);
+}
+
+.directions {
+    margin-top: 64px;
+
+    &__title {
+    font-weight: 600;
+    font-size: fluid(24, 48); 
+    color: #000;
+    }
+
+    &__cards {
+        margin-top: 32px;
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap:31px;
+
+        &-row1 {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        &-row2 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+    }
+
+    &__card-1 {
+        position: relative;
+        max-width: 584px;
+    }
+
+    &__card {
+        position: relative;
+        max-width: 379px;
+
+        &-image {
+            width: 100%;
+        }
+        &-name {
+            z-index: 3;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            position: absolute;
+            font-weight: 600;
+            font-size: fluid(28, 34);
+            text-align: center;
+            text-transform: uppercase;
+        }
+    }
+}
+
+@media screen and (max-width:834px) {
+    .directions {
+           &__card-1 {
+        max-width: 378px;
+           }
+            &__card {
+      
+       max-width: 242px;
+    }
+        &__cards {
+            gap: 30px;
+            
+        &-row1 {
+            gap: 30px;
+        }
+
+        &-row2 {
+            gap: 30px;
+        }
+        }
+    }
+}
+
+@media screen and (max-width:626px) {
+    .directions {
+        &__cards {
+            gap: 16px;
+            justify-content: center;
+            align-items: center;
+        }
+        &__cards-row1 {
+            grid-template-columns: repeat(1, 2fr);
+            gap: 16px;
+        }
+
+          &__cards-row2 {
+            grid-template-columns: repeat(1, 3fr);
+            gap: 16px;
+        }
+               &__card-1 {
+        max-width: 343px;
+           }
+            &__card {
+      
+        max-width: 343px;
+    }
+    }
+    
+}
+
+@media screen and (max-width: 500px) {
+  .directions {
+    margin-top: 32px;
+  }
+
+}

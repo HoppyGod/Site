@@ -1,0 +1,59 @@
+@function fluid($n, $f) {
+  @return clamp(#{$n}px, calc(#{$n}px + (#{$f} - #{$n}) * ((100vw - 375px) / (834 - 375))), #{$f}px);
+}
+
+.catalog {
+    margin-top: 64px;
+
+    &__title {
+    font-weight: 600;
+    font-size: fluid(24, 48); 
+    color: #000;
+    }
+
+    &__cards {
+        display: grid;
+        grid-template-columns: repeat(3, 2fr);
+        margin-bottom: 31px;
+        gap: 48px 32px;
+        margin-top: 32px; 
+    }
+
+    &__images {
+        position: absolute;
+        right: 10px;
+        top: 10px;
+        opacity: 0;
+    }
+    
+    &__link {
+        color: #000;
+        font-size: fluid(14, 16);
+        text-decoration: underline;
+    }
+}
+
+@media screen and (max-width:1228px) {
+        .catalog__cards {
+        display: grid;
+        grid-template-columns: repeat(2, 2fr);
+        gap: 30px 33px;
+    }
+}
+
+@media screen and (max-width:800px) {
+    .catalog__cards {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .catalog__card {
+        width: 342px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+
+  .catalog {
+    margin-top: 32px;
+  }
+}

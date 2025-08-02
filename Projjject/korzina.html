@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Korzina</title>
+    <link rel="stylesheet" href="./main.css">
+    <link
+            href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+            rel="stylesheet"/>
+    <link
+            href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic"
+            rel="stylesheet"/>
+</head>
+
+<body>
+<header class="header">
+    <div class="container">
+        <div class="header__content">
+            <h1 class="header__title">Интерьер.</h1>
+            <input type="text" placeholder="Поиск" class="header__input" id="input">
+            <nav class="header__menu">
+                <ul class="header__menu-list">
+                    <li><a class="header__menu-item" href="./katalog.html">Каталог</a></li>
+                    <li><a class="header__menu-item" href="./korzina.html">Корзина</a></li>
+                </ul>
+            </nav>
+            <div class="header__svg">
+                <img src="./images/header-svg-find.svg" alt="Find">
+                <img src="./images/header-svg-catalog.svg" alt="Catalog">
+                <img src="./images/header-svg-basket.svg" alt="Basket">
+            </div>
+        </div>
+        <span class="header__border"></span>
+    </div>
+</header>
+<section class="hero">
+    <div class="container">
+        <div class="hero__content">
+            <h2 class="hero__title">Корзина</h2>
+        </div>
+    </div>
+</section>
+<section class="tovar">
+    <div class="container">
+        <div class="tovar__content">
+            <div class="tovar__titles">
+                <h2 class="tovar__title">Товар</h2>
+                <h2 class="tovar__title-second">К-во</h2>
+            </div>
+            <div class="tovar__border tovar__border-none"></div>
+            <div class="tovar__wrapper">
+
+                <div class="tovar__cards">
+                    <div class="tovar__card">
+                        <img src="./images/stol.png" alt="Стол MENU">
+                        <div class="tovar__counter">
+                            <input type="number" min="1" max="100" class="tovar__count" value="1">
+                            <div class="tovar__svg">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M6 9L8 7L10 9" stroke="#CACDD8" stroke-width="1.6"
+                                          stroke-linecap="round"/>
+                                </svg>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10 7L8 9L6 7" stroke="#CACDD8" stroke-width="1.6"
+                                          stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="tovar__card-texts">
+                            <div class="tovar__card-name">Стол MENU</div>
+                            <div class="tovar__card-paragraph">Для того чтобы трапезничать было приятно, необходим
+                                правильный обеденный стол.
+                            </div>
+                            <div class="tovar__card-price">34 000 руб.</div>
+                            <div class="tovar__card-links">
+                                <a href="#" class="tovar__card-link">Избранные</a>
+                                <a href="#" class="tovar__card-link">Удалить</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tovar__border" style="margin-top: 25px;"></div>
+                    <div class="tovar__card">
+                        <img src="./images/divan.png" alt="Диван NASTAN">
+                        <div class="tovar__counter">
+                            <input type="number" min="1" max="100" class="tovar__count" value="1">
+                            <div class="tovar__svg">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M6 9L8 7L10 9" stroke="#CACDD8" stroke-width="1.6"
+                                          stroke-linecap="round"/>
+                                </svg>
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none"
+                                     xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M10 7L8 9L6 7" stroke="#CACDD8" stroke-width="1.6"
+                                          stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="tovar__card-texts">
+                            <div class="tovar__card-name">Диван NASTAN</div>
+                            <div class="tovar__card-paragraph">Модель отличается простотой линий и форм, отсутствием
+                                броского декора.
+                            </div>
+                            <div class="tovar__card-price">80 000 руб.</div>
+                            <div class="tovar__card-links">
+                                <a href="#" class="tovar__card-link">Избранные</a>
+                                <a href="#" class="tovar__card-link">Удалить</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tovar__buttons">
+                        <button class="tovar__button">Очистить корзину</button>
+                        <button class="tovar__button">Продолжить покупки</button>
+                    </div>
+                </div>
+                <form action="#" class="tovar__form">
+                    <div class="tovar__form-title">Оформление заказа</div>
+                    <div class="tovar__form-inputs">
+                        <input type="text" placeholder="Имя Фамилия" class="tovar__form-input">
+                        <input type="number" placeholder="+ 7 904 000 80 80" class="tovar__form-input">
+                        <input type="text" placeholder="Адрес доставки" class="tovar__form-input">
+                    </div>
+                    <div class="tovar__form-finish">Итого: 128 000 руб.</div>
+                    <button class="tovar__form-button">Оформить заказ</button>
+                </form>
+            </div>
+        </div>
+        </div>
+</section>
+<section class="better">
+    <div class="container">
+        <div class="better__content">
+            <h2 class="better__title">Специальные предложения</h2>
+            <div class="better__cards">
+                <div class="product-card">
+                    <img src="./images/krovat.png" alt="Кровать TATRAN">
+                    <div class="product-card__name">Кровать TATRAN</div>
+                    <div class="product-card__paragraph">Основание из полированной нержавеющей стали, придает
+                        оригинальный парящий эффект.
+                    </div>
+                    <div class="product-card__price__container">
+                        <div class="product-card__price-active product-card__price">120 000 руб.</div>
+                        <div class="product-card__price-none product-card__price">140 000 руб</div>
+                    </div>
+                    <div class="product-card__images">
+                        <img class="img" src="./images/better-svg1.png" alt="">
+                        <img class="img" src="./images/heart_outline.png" alt="">
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="./images/catalog2.jpg" alt="Кресло VILORA">
+                    <div class="product-card__name">Кресло VILORA</div>
+                    <div class="product-card__paragraph">Мягкое и уютное, аккуратное и стильное. Упругие подушки
+                        сиденья и приятная на ощупь ткань.
+                    </div>
+                    <div class="product-card__price__container">
+                        <div class="product-card__price-active product-card__price">21 000 руб.</div>
+                        <div class="product-card__price-none product-card__price">28 000 руб.</div>
+                    </div>
+                    <div class="product-card__images">
+                        <img class="img" src="./images/better-svg1.png" alt="">
+                        <img class="img" src="./images/heart_outline.png" alt="">
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="./images/stol-menu.png" alt="Стол MENU">
+                    <div class="product-card__name">Стол MENU</div>
+                    <div class="product-card__paragraph">Для того чтобы трапезничать было приятно, необходим
+                        правильный обеденный стол.
+                    </div>
+                    <div class="product-card__price__container">
+                        <div class="product-card__price-active product-card__price">34 000 руб.</div>
+                        <div class="product-card__price-none product-card__price">45 000 руб.</div>
+                    </div>
+                    <div class="product-card__images">
+                        <img class="img" src="./images/better-svg1.png" alt="">
+                        <img class="img" src="./images/heart_outline.png" alt="">
+                    </div>
+                </div>
+            </div>
+            <a href="./catalog.html" class="better__link">Перейти в каталог</a>
+        </div>
+    </div>
+</section>
+<footer class="footer">
+    <div class="container">
+        <div class="footer__content">
+            <h2 class="footer__title">Интерьер.</h2>
+            <ul class="footer__menu">
+                <li><a class="footer__menu-item1" href="">Меню</a></li>
+                <li><a class="footer__menu-item" href="./index.html">Главная</a></li>
+                <li><a class="footer__menu-item" href="./katalog.html">Каталог</a></li>
+                <li><a class="footer__menu-item" href="./korzina.html">Корзина</a></li>
+            </ul>
+            <ul class="footer__feedbeck">
+                <li class="footer__feedbeck-item1">Контакты</li>
+                <li class="footer__feedbeck-item">+7 908 800 80 80</li>
+                <li class="footer__feedbeck-item">help@interier.com</li>
+                <li class="footer__icons">
+                    <img src="./images/vk.svg" alt="vk">
+                    <img src="./images/tg.svg" alt="tg">
+                    <img src="./images/dzen.svg" alt="dzen">
+                </li>
+            </ul>
+            <form class="footer__form" action="#">
+                <p class="footer__form-paragraph">Получайте наши новости и обновления</p>
+                <input type="text" class="footer__form-input" placeholder="Ваш e-mail">
+                <button class="footer__form-button">Подписаться</button>
+            </form>
+        </div>
+    </div>
+</footer>
+</body>
+
+</html>

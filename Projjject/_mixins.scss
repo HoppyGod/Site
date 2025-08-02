@@ -1,0 +1,9 @@
+@function fluid($n, $f) {
+  @return clamp(#{$n}px, calc(#{$n}px + (#{$f} - #{$n}) * ((100vw - 375px) / (1440 - 375))), #{$f}px);
+}
+
+@mixin headerTitle {
+    font-size: fluid(48, 64);
+    line-height: 70px; 
+    color: #fff;
+}

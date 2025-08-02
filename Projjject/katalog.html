@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog</title>
+    <link rel="stylesheet" href="./katalog.css">
+     <link href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic" rel="stylesheet" />
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__content">
+                <h1 class="header__title">Интерьер.</h1>
+                <input type="text" placeholder="Поиск" class="header__input" id="input">
+                <nav class="header__menu">
+                    <ul class="header__menu-list">
+                        <li><a class="header__menu-item" href="./katalog.html">Каталог</a></li>
+                        <li><a class="header__menu-item" href="./korzina.html">Корзина</a></li>
+                    </ul>
+                </nav>
+                <div class="header__svg">
+                    <img src="./images/header-svg-find.svg" alt="Find">
+                    <img src="./images/header-svg-catalog.svg" alt="Catalog">
+                    <img src="./images/header-svg-basket.svg" alt="Basket">
+                </div>
+            </div>
+            <span class="header__border"></span>
+        </div>
+    </header>
+    <section class="hero">
+        <div class="container">
+            <div class="hero__content">
+                <h2 class="hero__title">Каталог</h2>
+            </div>
+        </div>
+    </section>
+    <section class="katalog">
+        <div class="container">
+            <div class="katalog__content">
+                <div class="katalog__wrapper">
+                    <div class="katalog__titles">
+                        <h3 class="katalog__title">Главная</h3>
+                        <h3 class="katalog__title">Каталог товаров</h3>
+                    </div>
+                    <div class="katalog__buttons">
+                        <div class="katalog__select__wrapper">
+                            <select class="katalog__button katalog__select">
+                                <option value="">Фильтрация</option>
+                            </select>
+                        </div>
+                        <div class="katalog__select__wrapper">
+                            <select class="katalog__button katalog__button-2">
+                                <option value="">По популярности</option>
+                            </select>
+                        </div>
+                    </div>
+                    </div>
+                </div>
+                <div class="katalog__cards">
+                             <form action="#" method="get" class="dropdown">
+                        <div class="dropdown__body">
+                            <div class="dropdown__column">
+                                <fieldset>
+                                    <legend class="dropdown__column-title">Сроки доставки</legend>
+                                    <div class="dropdown__sroks">
+                                        <div class="dropdown__srok">
+                                            <input type="radio" name="radiobutton" id="any">
+                                            <label class="dropdown__srok-text" for="any">Неважно</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="radio" name="radiobutton" id="today">
+                                            <label class="dropdown__srok-text" for="today">Сегодня</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="radio" name="radiobutton" id="tomorrow">
+                                            <label class="dropdown__srok-text" for="tomorrow">Завтра</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="radio" name="radiobutton" id="three-day">
+                                            <label class="dropdown__srok-text" for="three-day">До 3 дней</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="radio" name="radiobutton" id="seven-day">
+                                            <label class="dropdown__srok-text" for="seven-day">До 7 дней</label>
+                                        </div>
+                                    </div>
+                                </fieldset>
+                                <fieldset style="margin-top: 32px;">
+                                    <legend class="dropdown__column-title">Цена</legend>
+                                    <p class="dropdown__paragraph">от 0 руб. до 100000 руб.</p>
+                                    <input type="range" style="margin-top: 14px;">
+                                </fieldset>
+                                <fieldset style="margin-top: 32px;">
+                                    <legend class="dropdown__column-title">Цвет</legend>
+                                    <div class="squares">
+                                        <input id="white" type="checkbox" class="square square-1">
+                                        <label for="white"></label>
+                                        <input id="dark" type="checkbox" class="square square-2">
+                                        <label for="dark"></label>
+                                        <input id="gray" type="checkbox" class="square square-3">
+                                        <label for="gray"></label>
+                                        <input id="red" type="checkbox" class="square square-4">
+                                        <label for="red"></label>
+                                        <input id="orange" type="checkbox" class="square square-5">
+                                        <label for="orange"></label>
+                                        <input id="yellow" type="checkbox" class="square square-6">
+                                        <label for="yellow"></label>
+                                        <input id="green" type="checkbox" class="square square-7">
+                                        <label for="green"></label>
+                                        <input id="salat" type="checkbox" class="square square-8">
+                                        <label for="salat"></label>
+                                        <input id="blue" type="checkbox" class="square square-9">
+                                        <label for="blue"></label>
+                                        <input id="siniy" type="checkbox" class="square square-10">
+                                        <label for="siniy"></label>
+                                        <input id="violet" type="checkbox" class="square square-11">
+                                        <label for="violet"></label>
+                                        <input id="malinoviy" type="checkbox" class="square square-12">
+                                        <label for="malinoviy"></label>
+                                        <input id="perlamut" type="checkbox" class="square square-13">
+                                        <label for="perlamut"></label>
+                                        <input id="pink" type="checkbox" class="square square-14">
+                                        <label for="pink"></label>
+                                    </div>
+                                </fieldset>
+                                </div>
+                                  <fieldset class="dropdown__column2">
+                                    <legend class="dropdown__column-title">Тип комнаты</legend>
+                                    <div class="dropdown__menu">
+                                        <div class="dropdown__srok">
+                                           <input type="checkbox" id="kitchen" class="square">
+                                           <label for="kitchen">Кухня и столовая</label>
+                                       </div>
+                                        <div class="dropdown__srok">
+                                            <input type="checkbox" id="bath" class="square">
+                                            <label for="bath">Ванная комната</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="checkbox" id="children-room" class="square">
+                                            <label for="children-room" >Детская комната</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="checkbox" id="office" class="square">
+                                            <label for="office">Домашний офис</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="checkbox" id="living-room" class="square">
+                                            <label for="living-room">Гостиная</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="checkbox" id="hallway" class="square">
+                                            <label for="hallway">Прихожая</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="checkbox" id="bedroom" class="square">
+                                            <label for="bedroom">Спальня</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="checkbox" id="wardrobe" class="square">
+                                            <label for="wardrobe">Гардероб</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="checkbox" id="dacha" class="square">
+                                            <label for="dacha" >Дача</label>
+                                        </div>
+                                        <div class="dropdown__srok">
+                                            <input type="checkbox" id="light" class="square">
+                                            <label for="light">Свет</label>
+                                        </div>
+                                    </div>
+                            </fieldset>
+                            <div class="dropdown__button">Применить</div>
+                            </div>
+                        </form>
+                    <div class="product-card">
+                               <img src="./images/tatran.png" alt="Кровать TATRAN">
+                               <div class="product-card__name">Кровать TATRAN</div>
+                               <div class="product-card__paragraph">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</div>
+                               <div class="product-card__price">120 000 руб.</div>
+                               <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                           </div>
+                           <div class="product-card">
+                              <img src="./images/catalog2.jpg" alt="Кресло VILORA">
+                              <div class="product-card__name">Кресло VILORA</div>
+                              <div class="product-card__paragraph">Мягкое и уютное, аккуратное и стильное. Упругие <br> подушки сиденья и приятная на ощупь ткань. </div>
+                              <div class="product-card__price">21 000 руб.</div>
+                              <div class="product-card__images">
+                               <img class="img" src="./images/better-svg1.png" alt="">
+                               <img class="img" src="./images/heart_outline.png" alt="">
+                              </div>
+                          </div>
+                              <div class="product-card">
+                               <img src="./images/catalog3.jpg" alt="Стол MENU">
+                               <div class="product-card__name">Стол MENU</div>
+                               <div class="product-card__paragraph">Для того чтобы трапезничать было приятно, <br> необходим правильный обеденный стол.</div>
+                               <div class="product-card__price">34 000 руб.</div>
+                               <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                     </div>
+                     <div class="product-card">
+                           <img src="./images/divanAsketa.png" alt="Диван ASKESTA">
+                           <div class="product-card__name">Диван ASKESTA</div>
+                           <div class="product-card__paragraph">Благодаря защелкивающемуся механизму диван легко раскладывается в комфортную кровать</div>
+                           <div class="product-card__price">68 000 руб.</div>
+                           <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                       </div>
+                           <div class="product-card">
+                           <img src="./images/kresloLunar.png" alt="Кресло LUNAR">
+                           <div class="product-card__name">Кресло LUNAR</div>
+                           <div class="product-card__paragraph">Прекрасно переносит солнечные лучи, перепады <br> влажности и любые осадки</div>
+                           <div class="product-card__price">40 000 руб.</div>
+                           <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                       </div>
+                           <div class="product-card">
+                           <img src="./images/Nastan.png" alt="Шкаф Nastan">
+                           <div class="product-card__name">Шкаф Nastan</div>
+                           <div class="product-card__paragraph">Мебель может быть оснащена разнообразными системами подсветки.</div>
+                           <div class="product-card__price">80 000 руб.</div>
+                           <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                       </div>
+<div class="product-card">
+                               <img src="./images/tatran.png" alt="Кровать TATRAN">
+                               <div class="product-card__name">Кровать TATRAN</div>
+                               <div class="product-card__paragraph">Основание из полированной нержавеющей стали, придает оригинальный парящий эффект.</div>
+                               <div class="product-card__price">120 000 руб.</div>
+                               <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                           </div>
+                           <div class="product-card">
+                              <img src="./images/catalog2.jpg" alt="">
+                              <div class="product-card__name">Кресло VILORA</div>
+                              <div class="product-card__paragraph">Мягкое и уютное, аккуратное и стильное. Упругие <br> подушки сиденья и приятная на ощупь ткань. </div>
+                              <div class="product-card__price">21 000 руб.</div>
+                              <div class="product-card__images">
+                               <img class="img" src="./images/better-svg1.png" alt="Кресло VILORA">
+                               <img class="img" src="./images/heart_outline.png" alt="">
+                              </div>
+                          </div>
+                              <div class="product-card">
+                               <img src="./images/catalog3.jpg" alt="Стол MENU">
+                               <div class="product-card__name">Стол MENU</div>
+                               <div class="product-card__paragraph">Для того чтобы трапезничать было приятно, <br> необходим правильный обеденный стол.</div>
+                               <div class="product-card__price">34 000 руб.</div>
+                               <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                     </div>
+                     <div class="product-card">
+                           <img src="./images/divanAsketa.png" alt="Диван ASKESTA">
+                           <div class="product-card__name">Диван ASKESTA</div>
+                           <div class="product-card__paragraph">Благодаря защелкивающемуся механизму диван легко раскладывается в комфортную кровать</div>
+                           <div class="product-card__price">68 000 руб.</div>
+                           <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                       </div>
+                           <div class="product-card">
+                           <img src="./images/kresloLunar.png" alt="Кресло LUNAR">
+                           <div class="product-card__name">Кресло LUNAR</div>
+                           <div class="product-card__paragraph">Прекрасно переносит солнечные лучи, перепады <br> влажности и любые осадки</div>
+                           <div class="product-card__price">40 000 руб.</div>
+                           <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                       </div>
+                           <div class="product-card">
+                           <img src="./images/Nastan.png" alt="Шкаф Nastan">
+                           <div class="product-card__name">Шкаф Nastan</div>
+                           <div class="product-card__paragraph">Мебель может быть оснащена разнообразными системами подсветки.</div>
+                           <div class="product-card__price">80 000 руб.</div>
+                           <div class="product-card__images">
+                                <img class="img" src="./images/better-svg1.png" alt="">
+                                <img class="img" src="./images/heart_outline.png" alt="">
+                               </div>
+                       </div>
+                    </div>
+                    <a href="#" class="katalog__link">Показать ещё</a>
+            </div>
+    </section>
+     <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <h2 class="footer__title">Интерьер.</h2>
+                <ul class="footer__menu">
+                    <li><a class="footer__menu-item1" href="">Меню</a></li>
+                    <li><a class="footer__menu-item" href="./index.html">Главная</a></li>
+                    <li><a class="footer__menu-item" href="./katalog.html">Каталог</a></li>
+                    <li><a class="footer__menu-item" href="./korzina.html">Корзина</a></li>
+                </ul>
+                <ul class="footer__feedbeck">
+                    <li class="footer__feedbeck-item1">Контакты</li>
+                    <li class="footer__feedbeck-item">+7 908 800 80 80 </li>
+                    <li class="footer__feedbeck-item">help@interier.com</li>
+                    <li class="footer__icons">
+                        <img src="./images/vk.svg" alt="vk">
+                        <img src="./images/tg.svg" alt="tg">
+                        <img src="./images/dzen.svg" alt="dzen">
+                    </li>
+                </ul>
+                <form class="footer__form" action="#">
+                    <p class="footer__form-paragraph">Получайте наши новости и обновления</p>
+                    <input type="text" class="footer__form-input" placeholder="Ваш e-mail">
+                    <button class="footer__form-button">Подписаться</button>
+                </form>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
